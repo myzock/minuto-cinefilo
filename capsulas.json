@@ -303,6 +303,18 @@
       "transcript": "transcripciones/el-descanso.txt"
     },
     {
+      "id": "el-grinch",
+      "ciclo": "Navidad",
+      "title": "El Grinch",
+      "film": "How the Grinch Stole Christmas",
+      "tmdb_id": 8871,
+      "date": "2026-12-15",
+      "hora": "10:00",
+      "description": "Horas de maquillaje, un entrenador de la CIA y los Bee Gees: todo lo que tuvo que aguantar Jim Carrey para convertirse en el personaje que odiaba la Navidad.",
+      "audio": "audio/el-grinch.mp3",
+      "transcript": "transcripciones/el-grinch.txt"
+    },
+    {
       "id": "el-expreso-polar",
       "ciclo": "Navidad",
       "title": "El expreso polar",
