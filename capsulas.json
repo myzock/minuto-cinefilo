@@ -260,7 +260,7 @@
       "title": "En busca del saco mágico",
       "film": "The Man with the Bag",
       "tmdb_id": 1137888,
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "hora": "10:00",
       "description": "A Papá Noel le roban la bolsa de los regalos y la única salida es pedirle ayuda a un ladrón. Treinta años después de El regalo prometido, Arnold Schwarzenegger vuelve a la Navidad, esta vez con el traje rojo puesto.",
       "audio": "audio/the-man-with-the-bag.mp3",
@@ -272,11 +272,23 @@
       "title": "El regalo prometido",
       "film": "Jingle All the Way",
       "tmdb_id": 9279,
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "hora": "10:00",
       "description": "Un padre, un muñeco agotado y un veinticuatro de diciembre. A treinta años de su estreno, la historia de cómo una cacería de juguetes se convirtió en la Navidad más caótica de Arnold Schwarzenegger.",
       "audio": "audio/el-regalo-prometido.mp3",
       "transcript": "transcripciones/el-regalo-prometido.txt"
+    },
+    {
+      "id": "realmente-amor",
+      "ciclo": "Navidad",
+      "title": "Realmente amor",
+      "film": "Love Actually",
+      "tmdb_id": 508,
+      "date": "2026-12-11",
+      "hora": "10:00",
+      "description": "Veintitrés años después, Realmente amor vuelve a los cines argentinos. Cómo dos películas que no arrancaban se convirtieron en nueve historias de amor y en un clásico de cada diciembre.",
+      "audio": "audio/realmente-amor.mp3",
+      "transcript": "transcripciones/realmente-amor.txt"
     }
   ]
 }
