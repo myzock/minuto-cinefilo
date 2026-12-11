@@ -253,6 +253,18 @@
       "description": "Ciento seis dólares en el banco y un guion que medio Hollywood quería comprar. La única condición de Sylvester Stallone era protagonizarlo. Yo soy Rocky cuenta cómo ganó esa pelea.",
       "audio": "audio/yo-soy-rocky.mp3",
       "transcript": "transcripciones/yo-soy-rocky.txt"
+    },
+    {
+      "id": "the-man-with-the-bag",
+      "ciclo": "Navidad",
+      "title": "En busca del saco mágico",
+      "film": "The Man with the Bag",
+      "tmdb_id": 1137888,
+      "date": "2026-12-11",
+      "hora": "10:00",
+      "description": "A Papá Noel le roban la bolsa de los regalos y la única salida es pedirle ayuda a un ladrón. Treinta años después de El regalo prometido, Arnold Schwarzenegger vuelve a la Navidad, esta vez con el traje rojo puesto.",
+      "audio": "audio/the-man-with-the-bag.mp3",
+      "transcript": "transcripciones/the-man-with-the-bag.txt"
     }
   ]
 }
