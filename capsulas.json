@@ -265,6 +265,18 @@
       "description": "A Papá Noel le roban la bolsa de los regalos y la única salida es pedirle ayuda a un ladrón. Treinta años después de El regalo prometido, Arnold Schwarzenegger vuelve a la Navidad, esta vez con el traje rojo puesto.",
       "audio": "audio/the-man-with-the-bag.mp3",
       "transcript": "transcripciones/the-man-with-the-bag.txt"
+    },
+    {
+      "id": "el-regalo-prometido",
+      "ciclo": "Navidad",
+      "title": "El regalo prometido",
+      "film": "Jingle All the Way",
+      "tmdb_id": 9279,
+      "date": "2026-12-12",
+      "hora": "10:00",
+      "description": "Un padre, un muñeco agotado y un veinticuatro de diciembre. A treinta años de su estreno, la historia de cómo una cacería de juguetes se convirtió en la Navidad más caótica de Arnold Schwarzenegger.",
+      "audio": "audio/el-regalo-prometido.mp3",
+      "transcript": "transcripciones/el-regalo-prometido.txt"
     }
   ]
 }
