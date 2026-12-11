@@ -289,6 +289,42 @@
       "description": "Veintitrés años después, Realmente amor vuelve a los cines argentinos. Cómo dos películas que no arrancaban se convirtieron en nueve historias de amor y en un clásico de cada diciembre.",
       "audio": "audio/realmente-amor.mp3",
       "transcript": "transcripciones/realmente-amor.txt"
+    },
+    {
+      "id": "el-descanso",
+      "ciclo": "Navidad",
+      "title": "El descanso",
+      "film": "The Holiday",
+      "tmdb_id": 1581,
+      "date": "2026-12-14",
+      "hora": "10:00",
+      "description": "Dos mujeres con el corazón roto cambian de casa por las fiestas. A veinte años de su estreno, la historia de cómo Nancy Meyers escribió El descanso pensando en sus actores, y del secreto de la casita inglesa.",
+      "audio": "audio/el-descanso.mp3",
+      "transcript": "transcripciones/el-descanso.txt"
+    },
+    {
+      "id": "el-expreso-polar",
+      "ciclo": "Navidad",
+      "title": "El expreso polar",
+      "film": "The Polar Express",
+      "tmdb_id": 5255,
+      "date": "2026-12-16",
+      "hora": "10:00",
+      "description": "Tom Hanks se lo leía a sus hijos cada Navidad, y terminó haciendo seis personajes. Cómo un libro infantil se convirtió en la primera película hecha completamente con captura digital.",
+      "audio": "audio/el-expreso-polar.mp3",
+      "transcript": "transcripciones/el-expreso-polar.txt"
+    },
+    {
+      "id": "mi-pobre-angelito",
+      "ciclo": "Navidad",
+      "title": "Mi pobre angelito",
+      "film": "Home Alone",
+      "tmdb_id": 771,
+      "date": "2026-12-24",
+      "hora": "10:00",
+      "description": "Un nene del buzón, dos ladrones y una casa llena de trampas. La historia detrás de Mi pobre angelito, la película que en Hollywood hasta inventó un verbo.",
+      "audio": "audio/mi-pobre-angelito.mp3",
+      "transcript": "transcripciones/mi-pobre-angelito.txt"
     }
   ]
 }
